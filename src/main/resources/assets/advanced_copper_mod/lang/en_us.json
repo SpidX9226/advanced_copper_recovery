@@ -3,6 +3,13 @@
   "block.advanced_copper_mod.example_block": "Example Block",
   "item.advanced_copper_mod.example_item": "Example Item",
 
+  "itemGroup.advanced_copper_mod.advanced_copper": "Copper++",
+
+  "item.advanced_copper_mod.exposed_copper_ingot": "Exposed Copper Ingot",
+  "item.advanced_copper_mod.weathered_copper_ingot": "Weathered Copper Ingot",
+  "item.advanced_copper_mod.oxidized_copper_ingot": "Oxidized Copper Ingot",
+
+
   "advanced_copper_mod.configuration.title": "Advanced++ Configs",
   "advanced_copper_mod.configuration.section.advanced_copper_mod.common.toml": "Advanced++ Configs",
   "advanced_copper_mod.configuration.section.advanced_copper_mod.common.toml.title": "Advanced++ Configs",

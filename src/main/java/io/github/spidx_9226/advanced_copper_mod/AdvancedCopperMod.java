@@ -41,10 +41,9 @@ public class AdvancedCopperMod {
         modEventBus.addListener(this::commonSetup);
 
         ModBlocks.register(modEventBus);
-        ModBlockEntities.register(modEventBus);
-        ModRecipeTypes.register(modEventBus);
-        ModRecipeSerializers.register(modEventBus);
+        
         ModItems.register(modEventBus);
+        ACCreativeModeTabs.CREATIVE_MODE_TABS.register(modEventBus);
 
         NeoForge.EVENT_BUS.register(this);
 

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "advanced_copper_mod:item/oxidized_copper_ingot"
+  }
+}
