@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "io.github.spidx_9226.advanced_copper_mod.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [],
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "overwrites": {
+    "requireAnnotations": true
+  }
+}

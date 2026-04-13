@@ -1,0 +1,13 @@
+{
+  "itemGroup.advanced_copper_mod": "Example Mod Tab",
+  "block.advanced_copper_mod.example_block": "Example Block",
+  "item.advanced_copper_mod.example_item": "Example Item",
+
+  "advanced_copper_mod.configuration.title": "Advanced++ Configs",
+  "advanced_copper_mod.configuration.section.advanced_copper_mod.common.toml": "Advanced++ Configs",
+  "advanced_copper_mod.configuration.section.advanced_copper_mod.common.toml.title": "Advanced++ Configs",
+  "advanced_copper_mod.configuration.items": "Item List",
+  "advanced_copper_mod.configuration.logDirtBlock": "Log Dirt Block",
+  "advanced_copper_mod.configuration.magicNumberIntroduction": "Magic Number Text",
+  "advanced_copper_mod.configuration.magicNumber": "Magic Number"
+}
