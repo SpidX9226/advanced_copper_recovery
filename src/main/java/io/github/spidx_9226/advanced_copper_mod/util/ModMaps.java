@@ -4,7 +4,7 @@ import java.util.Collections;
 import java.util.HashMap;
 import java.util.Map;
 
-import io.github.spidx_9226.advanced_copper_mod.init.ModItems;
+import io.github.spidx_9226.advanced_copper_mod.init.ACItems;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
 
@@ -30,7 +30,7 @@ public class ModMaps {
 
     private static Map<Item, Item> createOxidationMap() {
         Map<Item, Item> map = new HashMap();
-        addOxidationChain(map, Items.COPPER_INGOT, (Item)ModItems.EXPOSED_COPPER_INGOT.get(), (Item)ModItems.WEATHERED_COPPER_INGOT.get(), (Item)ModItems.OXIDIZED_COPPER_INGOT.get());
+        addOxidationChain(map, Items.COPPER_INGOT, (Item) ACItems.EXPOSED_COPPER_INGOT.get(), (Item) ACItems.WEATHERED_COPPER_INGOT.get(), (Item) ACItems.OXIDIZED_COPPER_INGOT.get());
 //        addOxidationChain(map, (Item)ModItems.COPPER_SWORD.get(), (Item)ModItems.EXPOSED_COPPER_SWORD.get(), (Item)ModItems.WEATHERED_COPPER_SWORD.get(), (Item)ModItems.OXIDIZED_COPPER_SWORD.get());
 //        addOxidationChain(map, (Item)ModItems.COPPER_PICKAXE.get(), (Item)ModItems.EXPOSED_COPPER_PICKAXE.get(), (Item)ModItems.WEATHERED_COPPER_PICKAXE.get(), (Item)ModItems.OXIDIZED_COPPER_PICKAXE.get());
 //        addOxidationChain(map, (Item)ModItems.COPPER_AXE.get(), (Item)ModItems.EXPOSED_COPPER_AXE.get(), (Item)ModItems.WEATHERED_COPPER_AXE.get(), (Item)ModItems.OXIDIZED_COPPER_AXE.get());

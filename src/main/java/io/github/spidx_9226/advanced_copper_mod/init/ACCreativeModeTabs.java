@@ -21,9 +21,9 @@ public class ACCreativeModeTabs {
                     .icon(() -> new ItemStack(Items.COPPER_INGOT))
                     .displayItems((params, output) -> {
                         output.accept(Items.COPPER_INGOT);
-                        output.accept(ModItems.EXPOSED_COPPER_INGOT.get());
-                        output.accept(ModItems.WEATHERED_COPPER_INGOT.get());
-                        output.accept(ModItems.OXIDIZED_COPPER_INGOT.get());
+                        output.accept(ACItems.EXPOSED_COPPER_INGOT.get());
+                        output.accept(ACItems.WEATHERED_COPPER_INGOT.get());
+                        output.accept(ACItems.OXIDIZED_COPPER_INGOT.get());
                     }).build()
     );
 }

@@ -2,6 +2,7 @@ package io.github.spidx_9226.advanced_copper_mod.init;
 
 import io.github.spidx_9226.advanced_copper_mod.AdvancedCopperMod;
 import io.github.spidx_9226.advanced_copper_mod.block.CopperLeavesBlock;
+import io.github.spidx_9226.advanced_copper_mod.block.ProductionFurnaceBlock;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.level.block.*;
@@ -11,7 +12,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-public class ModBlocks {
+public class ACBlocks {
     public static final DeferredRegister.Blocks BLOCKS = DeferredRegister.createBlocks(AdvancedCopperMod.MOD_ID);
 
     public static final DeferredBlock<CopperLeavesBlock> COPPER_LEAVES = BLOCKS.register(
@@ -21,6 +22,12 @@ public class ModBlocks {
                             ResourceKey.create(Registries.BLOCK, resourceLocation)
                     ).destroyTime(2.0f).explosionResistance(10.0f).sound(SoundType.COPPER_GRATE).mapColor(MapColor.COLOR_ORANGE).noOcclusion()
             )
+    );
+
+    public static final DeferredBlock<ProductionFurnaceBlock> WAXED_PRODUCTION_FURNACE_BLOCK = BLOCKS.register(
+            "waxed_production_furnace", registryName -> new ProductionFurnaceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)
+                    .requiresCorrectToolForDrops()
+                    .setId(ResourceKey.create(Registries.BLOCK, registryName)))
     );
 
 //    public static final DeferredBlock<WeatheredProductionFurnaceBlock> PRODUCTION_FURNACE_BLOCK = BLOCKS.register(

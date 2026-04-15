@@ -1,6 +1,9 @@
 package io.github.spidx_9226.advanced_copper_mod;
 
+import io.github.spidx_9226.advanced_copper_mod.gui.ProductionFurnaceScreen;
+import io.github.spidx_9226.advanced_copper_mod.init.ACMenuTypes;
 import net.minecraft.client.Minecraft;
+import net.neoforged.neoforge.client.event.RegisterMenuScreensEvent;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.ModContainer;
@@ -27,5 +30,10 @@ public class AdvancedCopperModClient {
         // Some client setup code
         AdvancedCopperMod.LOGGER.info("HELLO FROM CLIENT SETUP");
         AdvancedCopperMod.LOGGER.info("MINECRAFT NAME >> {}", Minecraft.getInstance().getUser().getName());
+    }
+
+    @SubscribeEvent
+    static void registerScreens(RegisterMenuScreensEvent event) {
+        event.register(ACMenuTypes.PRODUCTION_FURNACE_MENU.get(), ProductionFurnaceScreen::new);
     }
 }

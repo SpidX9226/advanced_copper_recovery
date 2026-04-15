@@ -11,7 +11,7 @@ import net.neoforged.bus.api.IEventBus;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-public class ModItems {
+public class ACItems {
     public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(AdvancedCopperMod.MOD_ID);
 
     // INGOTS
@@ -21,7 +21,7 @@ public class ModItems {
 
     public static final DeferredItem<BlockItem> COPPER_LEAVES = ITEMS.registerSimpleBlockItem(
             "copper_leaves",
-            ModBlocks.COPPER_LEAVES, new Item.Properties()
+            ACBlocks.COPPER_LEAVES, new Item.Properties()
     );
 
     public static final DeferredItem<WaxedatorItem> WAXEDATOR = ITEMS.registerItem(
