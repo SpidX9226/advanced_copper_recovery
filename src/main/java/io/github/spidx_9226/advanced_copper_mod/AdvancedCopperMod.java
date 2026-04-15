@@ -1,6 +1,8 @@
 package io.github.spidx_9226.advanced_copper_mod;
 
 import io.github.spidx_9226.advanced_copper_mod.init.*;
+
+import net.minecraft.world.inventory.RecipeBookType;
 import org.slf4j.Logger;
 
 import com.mojang.logging.LogUtils;
@@ -41,7 +43,8 @@ public class AdvancedCopperMod {
         modEventBus.addListener(this::commonSetup);
 
         ModBlocks.register(modEventBus);
-        
+
+
         ModItems.register(modEventBus);
         ACCreativeModeTabs.CREATIVE_MODE_TABS.register(modEventBus);
 
